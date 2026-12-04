@@ -4,46 +4,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A0A0A">
     <meta name="description"
-        content="Azentia.ai - Leading AI-powered solutions and IT services provider. Transform your business with intelligent automation, machine learning, and cutting-edge technology services.">
+        content="Azentia.ai — Security-first AI company founded in Bengaluru. Makers of Eyro, your AI eye on every threat, alongside enterprise AI systems, DevSecOps, and full-stack software platforms.">
     <meta name="keywords"
-        content="AI solutions, artificial intelligence, IT services, machine learning, AI consulting, temple management system, Mydhilyam, AI development, cloud services, data analytics">
+        content="Azentia.ai, Eyro, AI security, attack surface management, MCP security, AI agents security, secret leak detection, EventSphere, Bengaluru AI company, DevSecOps">
     <meta name="author" content="Azentia.ai">
     <meta name="robots" content="index, follow">
 
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Azentia.ai - AI-Powered Innovation & IT Services">
+    <!-- Favicons & App Icons -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="assets/icon/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icon/favicon-16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/icon/favicon-48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon/app-icon-dark-180.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Azentia.ai — AI That Sees. Security That Acts.">
     <meta property="og:description"
-        content="Transform your business with cutting-edge AI solutions and intelligent IT services. Expert AI consulting, custom development, and innovative products.">
+        content="Everything that exists, from A to Z. Continuous AI-driven visibility across your external exposure, leaked secrets, AI agents, and network.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://azentia.ai">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&q=80">
+    <meta property="og:image" content="https://azentia.ai/assets/brand/og-image-1200x630.jpg">
 
-    <!-- Twitter Card Meta Tags -->
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Azentia.ai - AI-Powered Innovation">
+    <meta name="twitter:title" content="Azentia.ai — AI · Security · Intelligence">
     <meta name="twitter:description"
-        content="Leading AI solutions and IT services provider helping businesses transform with intelligent technology.">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&q=80">
+        content="Security-first AI company founded in Bengaluru. Builders of Eyro and EventSphere.">
+    <meta name="twitter:image" content="https://azentia.ai/assets/brand/og-image-1200x630.jpg">
 
-    <!-- Canonical URL -->
     <link rel="canonical" href="https://azentia.ai">
+    <title>Azentia.ai — AI That Sees. Security That Acts.</title>
 
-    <title>Azentia.ai - AI Solutions & IT Services | Transform Your Business with AI</title>
+    <!-- Fonts (Brand Kit: Sora + JetBrains Mono + Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
-    <!-- Structured Data for SEO -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "Azentia.ai",
-      "description": "AI-powered solutions and IT services provider",
+      "description": "Security-first AI company building continuous attack surface intelligence (Eyro) and production AI & software platforms.",
       "url": "https://azentia.ai",
-      "logo": "https://azentia.ai/logo.png",
-      "sameAs": [
-        "https://linkedin.com/company/azentia-ai",
-        "https://twitter.com/azentiaai"
-      ],
+      "logo": "https://azentia.ai/assets/brand/azentia-mark-white.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "addressCountry": "IN"
+      },
       "contactPoint": {
         "@type": "ContactPoint",
         "email": "hello@azentia.ai",
@@ -51,1648 +69,686 @@
       }
     }
     </script>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --primary: #ffffff;
-            --secondary: #e5e5e5;
-            --accent: #d1d1d1;
-            --dark: #000000;
-            --dark-card: #0a0a0a;
-            --text: #ffffff;
-            --text-dim: #a3a3a3;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: var(--dark);
-            color: var(--text);
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
-
-        /* Animated Background */
-        .bg-animation {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 0;
-            opacity: 0.15;
-            background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.06) 0%, transparent 50%),
-                radial-gradient(circle at 40% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
-        }
-
-        .stars {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        .star {
-            position: absolute;
-            width: 2px;
-            height: 2px;
-            background: white;
-            border-radius: 50%;
-            animation: twinkle 3s infinite;
-        }
-
-        @keyframes twinkle {
-
-            0%,
-            100% {
-                opacity: 0.3;
-            }
-
-            50% {
-                opacity: 1;
-            }
-        }
-
-        /* Header */
-        header {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 1.5rem 5%;
-            background: rgba(0, 0, 0, 0.95);
-            backdrop-filter: blur(10px);
-            z-index: 1000;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.3s;
-        }
-
-        header.scrolled {
-            padding: 1rem 5%;
-            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .logo {
-            font-size: 1.8rem;
-            font-weight: bold;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            width: 150px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-        }
-
-        .nav-links a {
-            color: var(--text);
-            text-decoration: none;
-            transition: color 0.3s;
-            position: relative;
-            font-weight: 500;
-        }
-
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--primary);
-            transition: width 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--primary);
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        /* Mobile Menu */
-        .mobile-menu-btn {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            background: none;
-            border: none;
-            cursor: pointer;
-        }
-
-        .mobile-menu-btn span {
-            width: 25px;
-            height: 3px;
-            background: var(--primary);
-            transition: all 0.3s;
-        }
-
-        /* Hero Section */
-        .hero {
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 8rem 5% 4rem;
-            z-index: 2;
-        }
-
-        .hero-content {
-            max-width: 1000px;
-            animation: fadeInUp 1s ease;
-        }
-
-        .hero h1 {
-            font-size: 4.5rem;
-            margin-bottom: 1.5rem;
-            color: var(--primary);
-            line-height: 1.2;
-            font-weight: 800;
-        }
-
-        .hero .subtitle {
-            font-size: 1.5rem;
-            color: var(--text);
-            margin-bottom: 1rem;
-            font-weight: 600;
-        }
-
-        .hero p {
-            font-size: 1.2rem;
-            color: var(--text-dim);
-            margin-bottom: 3rem;
-            line-height: 1.8;
-        }
-
-        .cta-buttons {
-            display: flex;
-            gap: 1.5rem;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 1rem 2.5rem;
-            border: none;
-            border-radius: 50px;
-            font-size: 1.1rem;
-            cursor: pointer;
-            transition: all 0.3s;
-            text-decoration: none;
-            display: inline-block;
-            font-weight: 600;
-        }
-
-        .btn-primary {
-            background: var(--primary);
-            color: var(--dark);
-            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(255, 255, 255, 0.5);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: var(--primary);
-            border: 2px solid var(--primary);
-        }
-
-        .btn-secondary:hover {
-            background: var(--primary);
-            color: var(--dark);
-        }
-
-        /* Stats Section */
-        .stats {
-            padding: 4rem 5%;
-            background: rgba(19, 19, 26, 0.5);
-            position: relative;
-            z-index: 2;
-        }
-
-        .stats-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 3rem;
-            text-align: center;
-        }
-
-        .stat-item h3 {
-            font-size: 3rem;
-            color: var(--primary);
-            margin-bottom: 0.5rem;
-        }
-
-        .stat-item p {
-            color: var(--text-dim);
-            font-size: 1.1rem;
-        }
-
-        /* About Section */
-        .about {
-            padding: 6rem 5%;
-            position: relative;
-            z-index: 2;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            color: var(--primary);
-            font-weight: 800;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            font-size: 1.2rem;
-            color: var(--text-dim);
-            margin-bottom: 4rem;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .about-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .about-text {
-            animation: fadeInLeft 1s ease;
-        }
-
-        .about-text h3 {
-            font-size: 2.2rem;
-            margin-bottom: 1.5rem;
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .about-text p {
-            font-size: 1.1rem;
-            color: var(--text-dim);
-            margin-bottom: 1.5rem;
-            line-height: 1.8;
-        }
-
-        .about-text ul {
-            list-style: none;
-            margin: 2rem 0;
-        }
-
-        .about-text ul li {
-            padding: 0.8rem 0;
-            color: var(--text-dim);
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .about-text ul li::before {
-            content: '✓';
-            color: var(--primary);
-            font-weight: bold;
-            font-size: 1.3rem;
-        }
-
-        .about-image {
-            position: relative;
-            animation: fadeInRight 1s ease;
-        }
-
-        .about-image img {
-            width: 100%;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(255, 255, 255, 0.2);
-        }
-
-        /* Why Choose Us */
-        .why-choose {
-            padding: 6rem 5%;
-            background: rgba(19, 19, 26, 0.5);
-            position: relative;
-            z-index: 2;
-        }
-
-        .features-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2.5rem;
-        }
-
-        .feature-card {
-            background: var(--dark-card);
-            padding: 2.5rem;
-            border-radius: 15px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.4s;
-        }
-
-        .feature-card:hover {
-            border-color: var(--primary);
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px rgba(255, 255, 255, 0.2);
-        }
-
-        .feature-icon {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .feature-card h4 {
-            font-size: 1.4rem;
-            margin-bottom: 1rem;
-            color: var(--primary);
-        }
-
-        .feature-card p {
-            color: var(--text-dim);
-            line-height: 1.7;
-        }
-
-        /* Products Section */
-        .products {
-            padding: 6rem 5%;
-            position: relative;
-            z-index: 2;
-        }
-
-        .products-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2.5rem;
-        }
-
-        .product-card {
-            background: var(--dark-card);
-            padding: 3rem;
-            border-radius: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.4s;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .product-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
-            opacity: 0;
-            transition: opacity 0.4s;
-        }
-
-        .product-card:hover {
-            transform: translateY(-10px);
-            border-color: var(--primary);
-            box-shadow: 0 20px 60px rgba(255, 255, 255, 0.3);
-        }
-
-        .product-card:hover::before {
-            opacity: 1;
-        }
-
-        .product-icon {
-            font-size: 3.5rem;
-            margin-bottom: 1.5rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .product-card h3 {
-            font-size: 2rem;
-            margin-bottom: 1rem;
-            color: var(--primary);
-            position: relative;
-            z-index: 1;
-        }
-
-        .product-card p {
-            color: var(--text-dim);
-            font-size: 1.05rem;
-            position: relative;
-            z-index: 1;
-            line-height: 1.7;
-            margin-bottom: 1.5rem;
-        }
-
-        .product-features {
-            list-style: none;
-            position: relative;
-            z-index: 1;
-            margin: 1.5rem 0;
-        }
-
-        .product-features li {
-            padding: 0.5rem 0;
-            color: var(--text-dim);
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
-        }
-
-        .product-features li::before {
-            content: '→';
-            color: var(--primary);
-            font-weight: bold;
-        }
-
-        .coming-soon {
-            opacity: 0.8;
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 0.4rem 1.2rem;
-            background: var(--primary);
-            color: var(--dark);
-            border-radius: 20px;
-            font-size: 0.85rem;
-            margin-top: 1rem;
-            font-weight: 600;
-        }
-
-        /* Services Section */
-        .services {
-            padding: 6rem 5%;
-            background: rgba(19, 19, 26, 0.5);
-            position: relative;
-            z-index: 2;
-        }
-
-        .services-container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .service-category {
-            margin-bottom: 4rem;
-        }
-
-        .category-title {
-            font-size: 2rem;
-            color: var(--primary);
-            margin-bottom: 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .service-card {
-            background: var(--dark-card);
-            padding: 2.5rem;
-            border-radius: 15px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all 0.3s;
-        }
-
-        .service-card:hover {
-            border-color: var(--primary);
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
-        }
-
-        .service-icon {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .service-card h4 {
-            font-size: 1.4rem;
-            margin-bottom: 1rem;
-            color: var(--primary);
-        }
-
-        .service-card p {
-            color: var(--text-dim);
-            line-height: 1.7;
-        }
-
-        /* Technologies */
-        .technologies {
-            padding: 6rem 5%;
-            position: relative;
-            z-index: 2;
-        }
-
-        .tech-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 2rem;
-        }
-
-        .tech-item {
-            background: var(--dark-card);
-            padding: 2rem;
-            border-radius: 15px;
-            text-align: center;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all 0.3s;
-        }
-
-        .tech-item:hover {
-            border-color: var(--primary);
-            transform: translateY(-5px);
-        }
-
-        .tech-item span {
-            font-size: 2.5rem;
-            display: block;
-            margin-bottom: 1rem;
-        }
-
-        .tech-item p {
-            color: var(--text);
-            font-weight: 500;
-        }
-
-        .tech-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 2rem;
-        }
-
-        .tech-item {
-            background: var(--dark-card);
-            padding: 2rem;
-            border-radius: 15px;
-            text-align: center;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all 0.3s;
-        }
-
-        .tech-item:hover {
-            border-color: var(--primary);
-            transform: translateY(-5px);
-        }
-
-        .tech-item span {
-            font-size: 2.5rem;
-            display: block;
-            margin-bottom: 1rem;
-        }
-
-        .tech-item p {
-            color: var(--text);
-            font-weight: 500;
-        }
-
-        /* Process Section */
-        .process {
-            padding: 6rem 5%;
-            background: rgba(19, 19, 26, 0.5);
-            position: relative;
-            z-index: 2;
-        }
-
-        .process-steps {
-            max-width: 1000px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 3rem;
-        }
-
-        .process-step {
-            display: flex;
-            gap: 2rem;
-            align-items: flex-start;
-        }
-
-        .step-number {
-            min-width: 60px;
-            height: 60px;
-            background: var(--primary);
-            color: var(--dark);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            font-weight: bold;
-            flex-shrink: 0;
-        }
-
-        .step-content h4 {
-            font-size: 1.5rem;
-            color: var(--primary);
-            margin-bottom: 0.5rem;
-        }
-
-        .step-content p {
-            color: var(--text-dim);
-            line-height: 1.7;
-        }
-
-        /* Testimonials */
-        .testimonials {
-            padding: 6rem 5%;
-            position: relative;
-            z-index: 2;
-        }
-
-        .testimonial-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2.5rem;
-        }
-
-        .testimonial-card {
-            background: var(--dark-card);
-            padding: 2.5rem;
-            border-radius: 15px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            position: relative;
-        }
-
-        .quote-icon {
-            font-size: 3rem;
-            color: var(--primary);
-            opacity: 0.3;
-            position: absolute;
-            top: 1rem;
-            right: 1rem;
-        }
-
-        .testimonial-text {
-            color: var(--text-dim);
-            font-style: italic;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .testimonial-author {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .author-avatar {
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            background: var(--primary);
-            color: var(--dark);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            font-weight: bold;
-        }
-
-        .author-info h5 {
-            color: var(--text);
-            margin-bottom: 0.2rem;
-        }
-
-        .author-info p {
-            color: var(--text-dim);
-            font-size: 0.9rem;
-        }
-
-        /* CTA Section */
-        .cta-section {
-            padding: 6rem 5%;
-            background: rgba(255, 255, 255, 0.05);
-            position: relative;
-            z-index: 2;
-            text-align: center;
-        }
-
-        .cta-content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .cta-content h2 {
-            font-size: 3rem;
-            margin-bottom: 1.5rem;
-            color: var(--primary);
-        }
-
-        .cta-content p {
-            font-size: 1.3rem;
-            color: var(--text-dim);
-            margin-bottom: 2.5rem;
-        }
-
-        /* Contact Section */
-        .contact {
-            padding: 6rem 5%;
-            position: relative;
-            z-index: 2;
-        }
-
-        .contact-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-        }
-
-        .contact-info h3 {
-            font-size: 2rem;
-            color: var(--primary);
-            margin-bottom: 2rem;
-        }
-
-        .contact-details {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-        }
-
-        .contact-item-icon {
-            font-size: 1.5rem;
-            color: var(--primary);
-            margin-top: 0.2rem;
-        }
-
-        .contact-item-content h4 {
-            color: var(--text);
-            margin-bottom: 0.5rem;
-        }
-
-        .contact-item-content p {
-            color: var(--text-dim);
-        }
-
-        .contact-form-container {
-            background: var(--dark-card);
-            padding: 3rem;
-            border-radius: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .form-group {
-            margin-bottom: 1.5rem;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 0.5rem;
-            color: var(--text);
-            font-weight: 500;
-        }
-
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 1rem;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 10px;
-            color: var(--text);
-            font-size: 1rem;
-            transition: all 0.3s;
-        }
-
-        .form-group input:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--primary);
-            background: rgba(255, 255, 255, 0.08);
-        }
-
-        .form-group textarea {
-            resize: vertical;
-            min-height: 120px;
-        }
-
-        .submit-btn {
-            width: 100%;
-        }
-
-        /* Footer */
-        footer {
-            padding: 4rem 5% 2rem;
-            background: var(--dark-card);
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            position: relative;
-            z-index: 2;
-        }
-
-        .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
-
-        .footer-section h4 {
-            color: var(--primary);
-            margin-bottom: 1.5rem;
-            font-size: 1.3rem;
-        }
-
-        .footer-section p,
-        .footer-section a {
-            color: var(--text-dim);
-            text-decoration: none;
-            display: block;
-            margin-bottom: 0.8rem;
-            transition: color 0.3s;
-        }
-
-        .footer-section a:hover {
-            color: var(--primary);
-        }
-
-        .social-links {
-            display: flex;
-            gap: 1rem;
-            margin-top: 1rem;
-        }
-
-        .social-links a {
-            width: 40px;
-            height: 40px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            transition: all 0.3s;
-        }
-
-        .social-links a:hover {
-            background: var(--primary);
-            color: var(--dark);
-            transform: translateY(-3px);
-        }
-
-        .footer-bottom {
-            text-align: center;
-            padding-top: 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            color: var(--text-dim);
-        }
-
-        /* Animations */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes fadeInLeft {
-            from {
-                opacity: 0;
-                transform: translateX(-30px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        @keyframes fadeInRight {
-            from {
-                opacity: 0;
-                transform: translateX(30px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        /* Scroll to top button */
-        .scroll-top {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            width: 50px;
-            height: 50px;
-            background: var(--primary);
-            color: var(--dark);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s;
-            z-index: 999;
-            font-weight: bold;
-        }
-
-        .scroll-top.visible {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .scroll-top:hover {
-            transform: translateY(-5px);
-        }
-
-        /* Responsive */
-        @media (max-width: 968px) {
-            .nav-links {
-                display: none;
-            }
-
-            .mobile-menu-btn {
-                display: flex;
-            }
-
-            .hero h1 {
-                font-size: 3rem;
-            }
-
-            .hero .subtitle {
-                font-size: 1.2rem;
-            }
-
-            .about-content,
-            .contact-container {
-                grid-template-columns: 1fr;
-            }
-
-            .section-title {
-                font-size: 2.5rem;
-            }
-
-            .products-grid,
-            .services-grid,
-            .features-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .process-step {
-                flex-direction: column;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero p {
-                font-size: 1.1rem;
-            }
-
-            .stats-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-    </style>
 </head>
 
-<body>
-    <!-- Animated Background -->
-    <div class="bg-animation"></div>
-    <div class="stars" id="stars"></div>
+<body class="is-loading">
+    <!-- Preloader -->
+    <div id="preloader" role="status" aria-label="Loading Azentia.ai">
+        <div class="preloader-reticle">
+            <img src="assets/brand/azentia-mark-white.svg" alt="" width="72" height="72">
+        </div>
+        <div class="preloader-label">AZENTIA.AI // INITIALIZING</div>
+        <div class="preloader-track"><span></span></div>
+    </div>
+
+    <!-- Subtle Precision Grid Backdrop -->
+    <div class="grid-backdrop" aria-hidden="true"></div>
 
     <!-- Header -->
-    <header id="header">
-        <nav>
-            <div class="logo">
-                <span><img class="logo" src="./azentia-white.png"/></span>
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-inner">
+            <a href="#home" class="brand-link" aria-label="Azentia.ai Home">
+                <img src="assets/brand/azentia-horizontal-white.svg" alt="azentia.ai" class="brand-logo" width="148" height="42">
+            </a>
+
+            <nav class="desktop-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#eyro">Eyro</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#story">Story</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-primary">Request Eyro Beta</a>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="mobileDrawer">
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#process">Process</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="mobile-menu-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer" hidden>
+            <nav aria-label="Mobile Navigation">
+                <ul class="mobile-nav-list">
+                    <li><a href="#eyro">Eyro Platform</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">AI &amp; Engineering Services</a></li>
+                    <li><a href="#story">The Azentia Story</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary mobile-drawer-cta">Request Eyro Beta</a>
+            </nav>
+        </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>Intelligence Meets Innovation</h1>
-            <p class="subtitle">Empowering Businesses with Next-Generation AI Solutions</p>
-            <p>Transform your organization with cutting-edge artificial intelligence and intelligent IT services that
-                drive exponential growth, optimize operations, and unlock unprecedented competitive advantages in the
-                digital age.</p>
-            <div class="cta-buttons">
-                <a href="#contact" class="btn btn-primary">Start Your AI Journey</a>
-                <a href="#products" class="btn btn-secondary">Explore Solutions</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="stats">
-        <div class="stats-grid">
-            <div class="stat-item">
-                <h3>99%</h3>
-                <p>Client Satisfaction</p>
-            </div>
-            <div class="stat-item">
-                <h3>50+</h3>
-                <p>AI Models Deployed</p>
-            </div>
-            <div class="stat-item">
-                <h3>24/7</h3>
-                <p>Support Available</p>
-            </div>
-            <div class="stat-item">
-                <h3>100%</h3>
-                <p>Data Security</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2 class="section-title">About Azentia.ai</h2>
-        <p class="section-subtitle">Building the Future of Intelligent Business Solutions</p>
-        <div class="about-content">
-            <div class="about-text">
-                <h3>Pioneering AI Excellence Since Day One</h3>
-                <p>Born from a vision to democratize artificial intelligence, Azentia.ai emerged as a beacon of
-                    innovation in the rapidly evolving tech landscape. We believe that transformative AI capabilities
-                    should be accessible to every organization, regardless of size or industry.</p>
-                <p>Our journey began with a fundamental question: What if technology could truly understand, adapt to,
-                    and anticipate human needs? Today, we're answering that question through intelligent solutions that
-                    seamlessly blend with traditional IT services, creating a harmonious ecosystem of innovation.</p>
-                <p>From revolutionizing temple management systems to building enterprise-grade AI platforms, we're
-                    crafting tools that don't just solve problems—they anticipate them. Our multidisciplinary team of
-                    visionaries, data scientists, engineers, and strategists work tirelessly to push the boundaries of
-                    what's possible.</p>
-                <ul>
-                    <li>Deep expertise in machine learning and neural networks</li>
-                    <li>Proven track record in AI implementation across industries</li>
-                    <li>Commitment to ethical AI development and deployment</li>
-                    <li>Agile methodology for rapid innovation and iteration</li>
-                </ul>
-            </div>
-            <div class="about-image">
-                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
-                    alt="AI Technology and Innovation">
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Choose Us -->
-    <section class="why-choose">
-        <h2 class="section-title">Why Choose Azentia.ai</h2>
-        <p class="section-subtitle">Excellence in Every Solution We Deliver</p>
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon">🎯</div>
-                <h4>Tailored Solutions</h4>
-                <p>Custom AI strategies designed specifically for your business challenges, ensuring maximum ROI and
-                    seamless integration with existing systems.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">🚀</div>
-                <h4>Cutting-Edge Technology</h4>
-                <p>Leveraging the latest advancements in AI, machine learning, and deep learning to keep you ahead of
-                    the competition.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">🛡️</div>
-                <h4>Enterprise Security</h4>
-                <p>Bank-grade security protocols and compliance standards to protect your sensitive data and
-                    intellectual property.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">⚡</div>
-                <h4>Rapid Deployment</h4>
-                <p>Agile development methodologies ensure quick time-to-market without compromising on quality or
-                    performance.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">💡</div>
-                <h4>Expert Team</h4>
-                <p>World-class AI researchers, engineers, and consultants with decades of combined experience in
-                    technology innovation.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">📈</div>
-                <h4>Scalable Architecture</h4>
-                <p>Future-proof solutions that grow with your business, from startup to enterprise scale without
-                    architectural overhaul.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products Section -->
-    <section class="products" id="products">
-        <h2 class="section-title">Our Products</h2>
-        <p class="section-subtitle">Innovative Solutions Powered by Artificial Intelligence</p>
-        <div class="products-grid">
-            <div class="product-card">
-                <div class="product-icon">🕉️</div>
-                <h3>Mydhilyam</h3>
-                <p>Revolutionary AI-powered temple management ecosystem that transforms how religious institutions
-                    operate. Streamline every aspect of temple administration with intelligent automation and
-                    data-driven insights.</p>
-                <ul class="product-features">
-                    <li>Smart donation management and transparent tracking</li>
-                    <li>Automated event scheduling and devotee notifications</li>
-                    <li>Digital darshan booking and crowd management</li>
-                    <li>Inventory management for prasadam and pooja items</li>
-                    <li>Financial reporting and compliance automation</li>
-                    <li>Multi-language support for global accessibility</li>
-                </ul>
-                <span class="badge">Available Now</span>
-            </div>
-            <div class="product-card coming-soon">
-                <div class="product-icon">🤖</div>
-                <h3>AI Assistant Suite</h3>
-                <p>Next-generation conversational AI platform that understands context, learns from interactions, and
-                    delivers personalized experiences across multiple channels.</p>
-                <ul class="product-features">
-                    <li>Natural language processing and understanding</li>
-                    <li>Multi-modal interaction capabilities</li>
-                    <li>Industry-specific knowledge domains</li>
-                    <li>Seamless CRM and ERP integration</li>
-                </ul>
-                <span class="badge">Coming Q2 2025</span>
-            </div>
-            <div class="product-card coming-soon">
-                <div class="product-icon">📊</div>
-                <h3>Predictive Analytics Platform</h3>
-                <p>Advanced machine learning platform that turns your data into actionable predictions, helping you make
-                    informed decisions before opportunities pass.</p>
-                <ul class="product-features">
-                    <li>Real-time data processing and analysis</li>
-                    <li>Customizable prediction models</li>
-                    <li>Interactive visualization dashboards</li>
-                    <li>Automated insight generation</li>
-                </ul>
-                <span class="badge">Coming Q3 2025</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <h2 class="section-title">Our Services</h2>
-        <p class="section-subtitle">Comprehensive IT Solutions for Modern Businesses</p>
-        <div class="services-container">
-            <!-- AI-Powered Services -->
-            <div class="service-category">
-                <h3 class="category-title"><span>🤖</span> AI-Powered Services</h3>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">🧠</div>
-                        <h4>Machine Learning Solutions</h4>
-                        <p>Custom ML models for predictive analytics, pattern recognition, and intelligent automation
-                            tailored to your specific business needs.</p>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        AI &middot; SECURITY &middot; INTELLIGENCE
                     </div>
-                    <div class="service-card">
-                        <div class="service-icon">💬</div>
-                        <h4>Natural Language Processing</h4>
-                        <p>Advanced NLP solutions for sentiment analysis, chatbots, document processing, and
-                            multilingual content understanding.</p>
+                    <h1>AI that sees.<br>Security that acts.</h1>
+                    <p class="hero-lead">
+                        Every new AI agent, MCP server, cloud service, and API key opens a new door to the outside world.
+                        <strong>Azentia</strong> builds AI that sees your company the way an attacker does—continuously,
+                        from <strong>A to Z</strong>—and tells you exactly what to fix first.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#eyro" class="btn btn-primary">
+                            Explore Eyro
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+                            </svg>
+                        </a>
+                        <a href="#products" class="btn btn-secondary">Explore Products</a>
                     </div>
-                    <div class="service-card">
-                        <div class="service-icon">👁️</div>
-                        <h4>Computer Vision</h4>
-                        <p>Image recognition, object detection, facial recognition, and visual quality control systems
-                            for industrial applications.</p>
+                    <div class="hero-meta">
+                        <div class="hero-meta-item">
+                            <span class="mono-label">ORIGIN</span>
+                            <span>Founded in Bengaluru, India</span>
+                        </div>
+                        <div class="hero-meta-divider" aria-hidden="true"></div>
+                        <div class="hero-meta-item">
+                            <span class="mono-label">PROMISE</span>
+                            <span>Everything that exists, A&ndash;Z</span>
+                        </div>
                     </div>
-                    <div class="service-card">
-                        <div class="service-icon">🎯</div>
-                        <h4>AI Strategy Consulting</h4>
-                        <p>Strategic roadmap development for AI adoption, identifying opportunities, and creating
-                            implementation plans aligned with business goals.</p>
+                </div>
+
+                <!-- Interactive Reticle Architecture Console -->
+                <div class="hero-console" aria-label="Eyro four-quadrant reticle architecture">
+                    <div class="console-header">
+                        <span class="mono-code">EYRO // RETICLE ARCHITECTURE</span>
+                        <span class="status-pill"><span class="status-dot"></span>CONTINUOUS WATCH</span>
                     </div>
-                    <div class="service-card">
-                        <div class="service-icon">🔄</div>
-                        <h4>Process Automation</h4>
-                        <p>Intelligent automation of repetitive tasks using RPA combined with AI for enhanced
-                            decision-making capabilities.</p>
+
+                    <div class="reticle-stage">
+                        <div class="reticle-rings" aria-hidden="true"></div>
+                        <svg class="reticle-svg" viewBox="0 0 320 320" role="img" aria-label="Interactive four-module Eyro reticle">
+                            <!-- Subtle crosshair axes -->
+                            <line x1="160" y1="12" x2="160" y2="308" class="axis-line" />
+                            <line x1="12" y1="160" x2="308" y2="160" class="axis-line" />
+                            <circle cx="160" cy="160" r="144" class="outer-ring" />
+
+                            <!-- Q1: Top-Right — Eyro Exposure -->
+                            <g class="reticle-quadrant is-active" data-module="exposure" tabindex="0" role="button" aria-label="Inspect Eyro Exposure module">
+                                <path d="M168 38 A122 122 0 0 1 282 152 L206 152 A46 46 0 0 0 168 114 Z" />
+                                <text x="218" y="102" class="quad-num">01</text>
+                            </g>
+
+                            <!-- Q2: Bottom-Right — Eyro Leaks -->
+                            <g class="reticle-quadrant" data-module="leaks" tabindex="0" role="button" aria-label="Inspect Eyro Leaks module">
+                                <path d="M282 168 A122 122 0 0 1 168 282 L168 206 A46 46 0 0 0 206 168 Z" />
+                                <text x="218" y="226" class="quad-num">02</text>
+                            </g>
+
+                            <!-- Q3: Bottom-Left — Eyro Agents -->
+                            <g class="reticle-quadrant" data-module="agents" tabindex="0" role="button" aria-label="Inspect Eyro Agents module">
+                                <path d="M152 282 A122 122 0 0 1 38 168 L114 168 A46 46 0 0 0 152 206 Z" />
+                                <text x="102" y="226" class="quad-num">03</text>
+                            </g>
+
+                            <!-- Q4: Top-Left — Eyro Network -->
+                            <g class="reticle-quadrant" data-module="network" tabindex="0" role="button" aria-label="Inspect Eyro Network module">
+                                <path d="M38 152 A122 122 0 0 1 152 38 L152 114 A46 46 0 0 0 114 152 Z" />
+                                <text x="102" y="102" class="quad-num">04</text>
+                            </g>
+
+                            <!-- Central Intelligence Core -->
+                            <circle cx="160" cy="160" r="24" class="core-ring" />
+                            <circle cx="160" cy="160" r="9" class="core-dot" />
+                        </svg>
                     </div>
-                    <div class="service-card">
-                        <div class="service-icon">📈</div>
-                        <h4>Data Science & Analytics</h4>
-                        <p>Transform raw data into actionable insights with advanced statistical analysis,
-                            visualization, and predictive modeling.</p>
+
+                    <div class="console-readout" id="consoleReadout">
+                        <div class="readout-top">
+                            <span class="mono-code" id="readoutCode">MODULE 01 // OUTSIDE-IN SURFACE</span>
+                            <span class="readout-tag" id="readoutTag">ACTIVE WATCH</span>
+                        </div>
+                        <h2 class="readout-title" id="readoutTitle">Eyro Exposure</h2>
+                        <p class="readout-desc" id="readoutDesc">
+                            Discovers public domains, cloud endpoints, open ports, and services that should remain behind VPN—before attackers find them.
+                        </p>
+                        <div class="readout-tabs" role="tablist" aria-label="Eyro modules">
+                            <button type="button" class="readout-tab is-active" data-module="exposure" role="tab" aria-selected="true">01 Exposure</button>
+                            <button type="button" class="readout-tab" data-module="leaks" role="tab" aria-selected="false">02 Leaks</button>
+                            <button type="button" class="readout-tab" data-module="agents" role="tab" aria-selected="false">03 Agents</button>
+                            <button type="button" class="readout-tab" data-module="network" role="tab" aria-selected="false">04 Network</button>
+                        </div>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Traditional IT Services -->
-            <div class="service-category">
-                <h3 class="category-title"><span>💻</span> Traditional IT Services</h3>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">🔧</div>
-                        <h4>Comprehensive IT Solutions</h4>
-                        <p>End-to-end IT services including custom software development, web and mobile applications,
-                            cloud infrastructure management, cybersecurity, IT consulting, and digital transformation.
-                            We deliver scalable, secure, and high-performance solutions using modern technologies and
-                            industry best practices to support your business growth.</p>
+        <!-- Focus Strip -->
+        <section class="strip" aria-label="Core Coverage">
+            <div class="container strip-grid">
+                <div class="strip-item">
+                    <span class="strip-value">A&ndash;Z</span>
+                    <span class="strip-label">Complete Asset Visibility</span>
+                </div>
+                <div class="strip-item">
+                    <span class="strip-value">04</span>
+                    <span class="strip-label">Unified Eyro Watch Modules</span>
+                </div>
+                <div class="strip-item">
+                    <span class="strip-value">24/7</span>
+                    <span class="strip-label">Continuous Surface Monitoring</span>
+                </div>
+                <div class="strip-item">
+                    <span class="strip-value">04</span>
+                    <span class="strip-label">CERT-In &middot; DPDP &middot; ISO 27001 &middot; SOC 2</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flagship Product: Eyro -->
+        <section class="section" id="eyro">
+            <div class="container">
+                <div class="section-head split-head">
+                    <div>
+                        <span class="eyebrow">01 // FLAGSHIP PLATFORM</span>
+                        <h2>Eyro &mdash; Your AI eye on every threat.</h2>
+                    </div>
+                    <div class="section-head-aside">
+                        <p>
+                            Most companies cannot answer simple questions about their own infrastructure: which services are public,
+                            whether a token leaked, or what yesterday&rsquo;s deployment opened. Eyro answers them continuously.
+                        </p>
+                        <div class="inline-badge-row">
+                            <span class="mono-pill">PRIVATE BETA</span>
+                            <span class="mono-pill">VERIFIED-DOMAIN SCANNING</span>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
+                <div class="eyro-grid">
+                    <article class="eyro-card" data-reveal>
+                        <div class="card-top">
+                            <span class="mono-index">01 / EXPOSURE</span>
+                            <span class="quad-mini" aria-hidden="true">NE</span>
+                        </div>
+                        <h3>Eyro Exposure</h3>
+                        <p>
+                            Continuous outside-in attack surface discovery across domains, cloud services, API gateways, and staging
+                            endpoints—catching services that accidentally cross out of private networks.
+                        </p>
+                        <ul class="spec-list">
+                            <li>Verified-domain external surface mapping</li>
+                            <li>Change detection between deployments</li>
+                            <li>Prioritised remediation steps over alert noise</li>
+                        </ul>
+                    </article>
 
+                    <article class="eyro-card" data-reveal>
+                        <div class="card-top">
+                            <span class="mono-index">02 / LEAKS</span>
+                            <span class="quad-mini" aria-hidden="true">SE</span>
+                        </div>
+                        <h3>Eyro Leaks</h3>
+                        <p>
+                            Watches for exposed API keys, credentials, environment files, and secrets across public surfaces and
+                            connected repositories before automated bots exploit them.
+                        </p>
+                        <ul class="spec-list">
+                            <li>API key, token, and credential leak detection</li>
+                            <li>Exposure severity &amp; blast-radius context</li>
+                            <li>Guided rotation &amp; revocation workflows</li>
+                        </ul>
+                    </article>
 
-    <!-- Process Section -->
-    <section class="process" id="process">
-        <h2 class="section-title">Our Process</h2>
-        <p class="section-subtitle">A Proven Methodology for Success</p>
-        <div class="process-steps">
-            <div class="process-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                    <h4>Discovery & Analysis</h4>
-                    <p>We dive deep into understanding your business challenges, goals, and existing infrastructure.
-                        Through comprehensive workshops and stakeholder interviews, we identify opportunities for AI
-                        integration and process optimization.</p>
+                    <article class="eyro-card" data-reveal>
+                        <div class="card-top">
+                            <span class="mono-index">03 / AGENTS</span>
+                            <span class="quad-mini" aria-hidden="true">SW</span>
+                        </div>
+                        <h3>Eyro Agents</h3>
+                        <p>
+                            Purpose-built visibility for the AI era. Audits exposed AI agents, Model Context Protocol (MCP)
+                            servers, tool permissions, and unguarded LLM endpoints.
+                        </p>
+                        <ul class="spec-list">
+                            <li>MCP server &amp; agent endpoint discovery</li>
+                            <li>Over-privileged tool &amp; prompt boundary checks</li>
+                            <li>Guardrails for Claude, OpenAI &amp; custom agents</li>
+                        </ul>
+                    </article>
+
+                    <article class="eyro-card" data-reveal>
+                        <div class="card-top">
+                            <span class="mono-index">04 / NETWORK</span>
+                            <span class="quad-mini" aria-hidden="true">NW</span>
+                        </div>
+                        <h3>Eyro Network</h3>
+                        <p>
+                            Monitors network-level exposure, unexpected outbound connections, and service-to-service boundaries so
+                            nothing on your infrastructure talks to places it shouldn&rsquo;t.
+                        </p>
+                        <ul class="spec-list">
+                            <li>Anomalous egress &amp; boundary drift alerts</li>
+                            <li>Multi-client MSP console visibility</li>
+                            <li>Evidence aligned to CERT-In, DPDP, ISO &amp; SOC 2</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="eyro-banner" data-reveal>
+                    <div class="eyro-banner-copy">
+                        <span class="mono-label">DESIGN PARTNER PROGRAM</span>
+                        <h3>Run a verified outside-in check on your domain.</h3>
+                        <p>We scan only what you own and verify—turning findings into clear, human-approved fixes.</p>
+                    </div>
+                    <a href="#contact" class="btn btn-primary" data-topic="Eyro Private Beta / Domain Scan">Join Private Beta</a>
                 </div>
             </div>
-            <div class="process-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                    <h4>Strategy & Planning</h4>
-                    <p>Based on our findings, we develop a detailed roadmap with clear milestones, timelines, and
-                        success metrics. Our team creates technical specifications and architecture designs aligned with
-                        your business objectives.</p>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="step-number">3</div>
-                <div class="step-content">
-                    <h4>Development & Implementation</h4>
-                    <p>Using agile methodologies, we build and test your solution in iterative sprints. This allows for
-                        continuous feedback, rapid adjustments, and ensures the final product exceeds expectations.</p>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="step-number">4</div>
-                <div class="step-content">
-                    <h4>Deployment & Training</h4>
-                    <p>We handle seamless deployment to production environments with minimal disruption. Our team
-                        provides comprehensive training to ensure your staff can leverage the new system effectively.
+        </section>
+
+        <!-- Products -->
+        <section class="section section-surface" id="products">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">02 // PRODUCTS</span>
+                    <h2>Platforms engineered by Azentia.</h2>
+                    <p>
+                        Alongside our continuous AI security platform Eyro, Azentia builds scalable software products
+                        designed for real-time operations, visibility, and control.
                     </p>
                 </div>
-            </div>
-            <div class="process-step">
-                <div class="step-number">5</div>
-                <div class="step-content">
-                    <h4>Support & Optimization</h4>
-                    <p>Our relationship doesn't end at launch. We provide ongoing support, performance monitoring, and
-                        continuous optimization to ensure your solution evolves with your business needs.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Testimonials -->
-    <section class="testimonials">
-        <h2 class="section-title">What Our Clients Say</h2>
-        <p class="section-subtitle">Success Stories from Industry Leaders</p>
-        <div class="testimonial-grid">
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <p class="testimonial-text">Azentia.ai transformed our temple operations completely. The Mydhilyam
-                    system
-                    has streamlined our donation tracking and devotee management beyond our expectations. Their AI
-                    expertise is truly remarkable.</p>
-                <div class="testimonial-author">
-                    <div class="author-avatar">R</div>
-                    <div class="author-info">
-                        <h5>Rajesh Kumar</h5>
-                        <p>Temple Administrator</p>
-                    </div>
+                <div class="portfolio-grid">
+                    <!-- EventSphere -->
+                    <article class="portfolio-card portfolio-card-wide" data-reveal>
+                        <div class="portfolio-header">
+                            <div>
+                                <span class="mono-label">PRODUCT // EVENT INFRASTRUCTURE</span>
+                                <h3>EventSphere &mdash; End-to-End Event Management Platform</h3>
+                            </div>
+                            <span class="status-badge">PLATFORM</span>
+                        </div>
+                        <p class="portfolio-desc">
+                            Subscription-based multi-event platform built for event management companies, expo organizers,
+                            cultural coordinators, and wedding planners—uniting online ticketing and financial tracking with
+                            on-the-ground mobile validation and live crowd control.
+                        </p>
+                        <div class="portfolio-columns">
+                            <ul class="spec-list">
+                                <li>Online QR/barcode ticketing &amp; real-time availability</li>
+                                <li>Mobile gate validation &amp; live footfall crowd tracking</li>
+                                <li>Stall allocation, vendor tracking &amp; interactive venue maps</li>
+                            </ul>
+                            <ul class="spec-list">
+                                <li>Sponsor exposure &amp; physical digital billboard management</li>
+                                <li>Income/expense accounting &amp; interactive analytics</li>
+                                <li>Public or member-only live streaming &amp; custom domains</li>
+                            </ul>
+                        </div>
+                        <div class="tag-row">
+                            <span>Multi-Event SaaS</span>
+                            <span>QR Validation</span>
+                            <span>Crowd Telemetry</span>
+                            <span>Billboard Sync</span>
+                            <span>Custom Domains</span>
+                        </div>
+                    </article>
                 </div>
             </div>
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <p class="testimonial-text">Working with Azentia.ai was a game-changer for our business. Their AI
-                    solutions helped us automate 60% of our operations, resulting in significant cost savings and
-                    improved efficiency.</p>
-                <div class="testimonial-author">
-                    <div class="author-avatar">P</div>
-                    <div class="author-info">
-                        <h5>Priya Sharma</h5>
-                        <p>Operations Director</p>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <p class="testimonial-text">The team at Azentia.ai delivered beyond expectations. Their technical
-                    expertise combined with excellent communication made the entire project smooth and successful.</p>
-                <div class="testimonial-author">
-                    <div class="author-avatar">A</div>
-                    <div class="author-info">
-                        <h5>Arun Menon</h5>
-                        <p>CTO, Tech Startup</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="cta-content">
-            <h2>Ready to Transform Your Business?</h2>
-            <p>Let's discuss how AI can revolutionize your operations and drive unprecedented growth</p>
-            <div class="cta-buttons">
-                <a href="#contact" class="btn btn-primary">Schedule a Consultation</a>
-                <a href="#products" class="btn btn-secondary">View Our Products</a>
-            </div>
-        </div>
-    </section>
+        <!-- Services Section -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">03 // ENGINEERING &amp; AI SERVICES</span>
+                    <h2>Deep systems craft, from agents to DevSecOps.</h2>
+                    <p>
+                        We partner with teams that refuse to stand still—building intelligent systems that amplify human insight
+                        while keeping security, observability, and architecture sound from day one.
+                    </p>
+                </div>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <h2 class="section-title">Get In Touch</h2>
-        <p class="section-subtitle">Let's Start Building the Future Together</p>
-        <div class="contact-container">
-            <div class="contact-info">
-                <h3>Contact Information</h3>
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <div class="contact-item-icon">📧</div>
-                        <div class="contact-item-content">
-                            <h4>Email</h4>
-                            <p>hello@azentia.ai</p>
-                            <p>support@azentia.ai</p>
+                <div class="services-grid">
+                    <article class="service-card" data-reveal>
+                        <span class="service-num">01</span>
+                        <h3>Agentic AI &amp; LLM Systems</h3>
+                        <p>
+                            Production multi-agent workflows, Claude and OpenAI integrations, LangChain/LangGraph pipelines, and
+                            custom Model Context Protocol (MCP) servers built with strict tool boundaries.
+                        </p>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <span class="service-num">02</span>
+                        <h3>DevSecOps &amp; Cloud Hardening</h3>
+                        <p>
+                            Kubernetes (AKS) architecture, container security, secret hygiene, CI/CD security gates, and network
+                            segmentation that close open doors before production release.
+                        </p>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <span class="service-num">03</span>
+                        <h3>Full-Stack Product Engineering</h3>
+                        <p>
+                            End-to-end web, mobile, and back-office platforms using FastAPI, Python, React, and PostgreSQL—built
+                            for real operational loads, payments, and multi-tenant isolation.
+                        </p>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <span class="service-num">04</span>
+                        <h3>Machine Learning &amp; NLP</h3>
+                        <p>
+                            Custom predictive models, document intelligence, semantic search, and conversational interfaces that
+                            turn raw operational data into clear, actionable decisions.
+                        </p>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <span class="service-num">05</span>
+                        <h3>Observability &amp; Reliability</h3>
+                        <p>
+                            Telemetry, Prometheus monitoring, audit logging, and resilient service topologies so engineering teams
+                            always know how their infrastructure is behaving.
+                        </p>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <span class="service-num">06</span>
+                        <h3>AI Strategy &amp; Compliance Readiness</h3>
+                        <p>
+                            Practical adoption roadmaps, security posture reviews, and technical evidence aligned with CERT-In,
+                            DPDP Act, ISO 27001, and SOC 2 expectations.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Light Paper Contrast Band: The Azentia Story & Core Beliefs -->
+        <section class="section section-paper" id="story">
+            <div class="container">
+                <div class="story-grid">
+                    <div class="story-main" data-reveal>
+                        <div class="story-brand-lockup">
+                            <img src="assets/brand/azentia-mark-black.svg" alt="Azentia Reticle Mark" width="44" height="44">
+                            <span class="eyebrow eyebrow-dark">04 // THE AZENTIA STORY</span>
+                        </div>
+                        <h2>Why we built an eye for everything that exists.</h2>
+                        <p>
+                            Azentia did not begin with a pitch deck or a funding round. It began with a founder and a laptop in
+                            Bengaluru—wiring AI agents, LLM pipelines, MCP servers, Kubernetes clusters, and cloud platforms for
+                            real businesses.
+                        </p>
+                        <p>
+                            Doing that work revealed the same pattern everywhere: teams were shipping AI faster than ever, and
+                            every new agent, repo, and service opened another door to the outside world. Attackers use AI to
+                            find those doors first. Most companies couldn&rsquo;t even see their own.
+                        </p>
+                        <p>
+                            So Azentia refocused on one clear mission: <strong>AI that keeps continuous watch over everything a
+                            company exposes</strong>, turning uncertainty into clarity and prioritised fixes.
+                        </p>
+
+                        <!-- Etymology Table -->
+                        <div class="etymology-box">
+                            <div class="etymology-row">
+                                <span class="ety-key">A&ndash;Z</span>
+                                <span class="ety-val">Everything, start to finish &mdash; complete coverage, no blind spots.</span>
+                            </div>
+                            <div class="etymology-row">
+                                <span class="ety-key">entia</span>
+                                <span class="ety-val">Latin for &ldquo;things that exist&rdquo; &mdash; every real asset, not a sample.</span>
+                            </div>
+                            <div class="etymology-row">
+                                <span class="ety-key">sentinel</span>
+                                <span class="ety-val">Echo of sentience and sentinel &mdash; intelligence that is aware and keeps watch.</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <div class="contact-item-icon">📍</div>
-                        <div class="contact-item-content">
-                            <h4>Location</h4>
-                            <p>Bangalore, Karnataka</p>
-                            <p>India</p>
+
+                    <div class="beliefs-panel" data-reveal>
+                        <span class="mono-label mono-dark">WHAT WE BELIEVE</span>
+                        <h3>Six principles behind every line of code.</h3>
+                        <div class="beliefs-list">
+                            <div class="belief-item">
+                                <span class="belief-num">01</span>
+                                <div>
+                                    <h4>See before you defend</h4>
+                                    <p>You cannot protect what you cannot see. Visibility comes first, from A to Z.</p>
+                                </div>
+                            </div>
+                            <div class="belief-item">
+                                <span class="belief-num">02</span>
+                                <div>
+                                    <h4>Always on</h4>
+                                    <p>Security is not a yearly audit. Systems change daily, so watching must be continuous.</p>
+                                </div>
+                            </div>
+                            <div class="belief-item">
+                                <span class="belief-num">03</span>
+                                <div>
+                                    <h4>Clarity over noise</h4>
+                                    <p>A thousand alerts protect nobody. We surface what matters most and how to fix it.</p>
+                                </div>
+                            </div>
+                            <div class="belief-item">
+                                <span class="belief-num">04</span>
+                                <div>
+                                    <h4>Security for everyone</h4>
+                                    <p>Strong protection should not depend on having a massive enterprise security team.</p>
+                                </div>
+                            </div>
+                            <div class="belief-item">
+                                <span class="belief-num">05</span>
+                                <div>
+                                    <h4>AI with a human in charge</h4>
+                                    <p>Our AI finds, explains, and suggests. People verify and decide.</p>
+                                </div>
+                            </div>
+                            <div class="belief-item">
+                                <span class="belief-num">06</span>
+                                <div>
+                                    <h4>Earn trust by being trustworthy</h4>
+                                    <p>We scan only verified owned assets and state plainly what we can and cannot see.</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="social-links">
-                    <a href="#" aria-label="LinkedIn">💼</a>
-                    <a href="#" aria-label="Twitter">🐦</a>
-                    <a href="#" aria-label="GitHub">💻</a>
-                    <a href="#" aria-label="Instagram">📸</a>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="section" id="process">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">05 // HOW WE WORK</span>
+                    <h2>Precision from discovery to continuous watch.</h2>
+                    <p>Whether onboarding your domain onto Eyro or engineering a custom AI platform, every engagement follows a disciplined loop.</p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-card" data-reveal>
+                        <span class="process-step-num">01</span>
+                        <h3>Surface &amp; Discovery</h3>
+                        <p>Map your existing domains, repositories, agents, cloud services, and operational bottlenecks with zero guesswork.</p>
+                    </div>
+                    <div class="process-card" data-reveal>
+                        <span class="process-step-num">02</span>
+                        <h3>Architecture &amp; Priorities</h3>
+                        <p>Define clear technical boundaries, security guardrails, and milestone priorities aligned with real business risk.</p>
+                    </div>
+                    <div class="process-card" data-reveal>
+                        <span class="process-step-num">03</span>
+                        <h3>Build &amp; Harden</h3>
+                        <p>Ship production code in focused sprints—pairing clean engineering with automated tests and secret/surface checks.</p>
+                    </div>
+                    <div class="process-card" data-reveal>
+                        <span class="process-step-num">04</span>
+                        <h3>Deploy &amp; Enable</h3>
+                        <p>Roll out to production cleanly with documentation, operator training, and transparent human-in-the-loop controls.</p>
+                    </div>
+                    <div class="process-card" data-reveal>
+                        <span class="process-step-num">05</span>
+                        <h3>Continuous Watch</h3>
+                        <p>Monitor posture drift, performance telemetry, and emerging exposures so new changes never silently open old doors.</p>
+                    </div>
                 </div>
             </div>
-            <div class="contact-form-container">
-                <div class="form-group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" placeholder="John Doe" required>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section section-surface" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-copy" data-reveal>
+                    <span class="eyebrow">06 // GET IN TOUCH</span>
+                    <h2>Start a conversation with Azentia.</h2>
+                    <p class="contact-lead">
+                        Interested in early access to <strong>Eyro</strong>, a verified-domain exposure review, or building
+                        secure AI and software systems with our team? Reach out directly.
+                    </p>
+
+                    <div class="contact-cards">
+                        <a href="mailto:hello@azentia.ai" class="contact-card">
+                            <span class="mono-label">GENERAL &amp; PARTNERSHIPS</span>
+                            <strong>hello@azentia.ai</strong>
+                        </a>
+                        <a href="mailto:support@azentia.ai" class="contact-card">
+                            <span class="mono-label">SUPPORT &amp; SECURITY</span>
+                            <strong>support@azentia.ai</strong>
+                        </a>
+                        <div class="contact-card">
+                            <span class="mono-label">HEADQUARTERS</span>
+                            <strong>Bengaluru, Karnataka, India</strong>
+                        </div>
+                    </div>
                 </div>
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" placeholder="john@example.com" required>
-                </div>
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" placeholder="How can we help?" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" placeholder="Tell us about your project..." required></textarea>
-                </div>
-                <button class="btn btn-primary submit-btn">Send Message</button>
+
+                <form class="contact-form" id="contactForm" novalidate data-reveal>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="contactName">Full Name</label>
+                            <input type="text" id="contactName" name="name" placeholder="Your name" required autocomplete="name">
+                        </div>
+                        <div class="form-field">
+                            <label for="contactEmail">Work Email</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="you@company.com" required autocomplete="email">
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="contactTopic">Topic</label>
+                        <select id="contactTopic" name="topic">
+                            <option value="Eyro Private Beta / Domain Scan">Eyro Private Beta / Verified Domain Scan</option>
+                            <option value="AI & MCP Architecture">Agentic AI, LLM &amp; MCP Architecture</option>
+                            <option value="Product / Full-Stack Engineering">Custom Product &amp; Platform Engineering</option>
+                            <option value="EventSphere Platform Inquiry">EventSphere Platform Inquiry</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="contactMessage">Project or Domain Context</label>
+                        <textarea id="contactMessage" name="message" rows="4"
+                            placeholder="Tell us about your domain, system architecture, or what you'd like to build..." required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-full">Compose &amp; Send Message</button>
+                    </div>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </form>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Azentia.ai</h4>
-                <p>Pioneering AI-powered solutions for the modern world. Transforming businesses through intelligent
-                    technology and innovation.</p>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="assets/brand/azentia-horizontal-white.svg" alt="azentia.ai" width="144" height="41">
+                    <p class="footer-tagline">AI &middot; SECURITY &middot; INTELLIGENCE</p>
+                    <p class="footer-summary">
+                        Security-first AI company in Bengaluru. Building Eyro and resilient intelligent systems from A to Z.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#eyro">Eyro Overview</a></li>
+                        <li><a href="#eyro">Exposure &amp; Leaks</a></li>
+                        <li><a href="#eyro">Agents &amp; Network</a></li>
+                        <li><a href="#contact">Private Beta</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Products &amp; Services</h4>
+                    <ul>
+                        <li><a href="#eyro">Eyro Security Platform</a></li>
+                        <li><a href="#products">EventSphere</a></li>
+                        <li><a href="#services">Agentic AI &amp; LLM Systems</a></li>
+                        <li><a href="#services">DevSecOps &amp; Cloud</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#story">The Azentia Story</a></li>
+                        <li><a href="#story">Core Beliefs</a></li>
+                        <li><a href="#process">Our Process</a></li>
+                        <li><button type="button" class="footer-link-btn" id="openTrustModal">Trust &amp; Scanning Policy</button></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-section">
-                <h4>Quick Links</h4>
-                <a href="#home">Home</a>
-                <a href="#about">About Us</a>
-                <a href="#products">Products</a>
-                <a href="#services">Services</a>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Azentia.ai. All rights reserved.</p>
+                <p class="mono-code">AI THAT SEES. SECURITY THAT ACTS.</p>
             </div>
-            <div class="footer-section">
-                <h4>Products</h4>
-                <a href="#products">Mydhilyam</a>
-                <a href="#products">AI Assistant Suite</a>
-                <a href="#products">Analytics Platform</a>
-            </div>
-            <div class="footer-section">
-                <h4>Legal</h4>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-                <a href="#">Cookie Policy</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Azentia.ai. All rights reserved.</p>
         </div>
     </footer>
 
-    <!-- Scroll to Top Button -->
-    <div class="scroll-top" id="scrollTop">↑</div>
+    <!-- Trust & Scanning Commitment Modal -->
+    <div class="modal-backdrop" id="trustModal" hidden role="dialog" aria-modal="true" aria-labelledby="trustModalTitle">
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span class="mono-label">TRUST &amp; ETHICAL SCANNING</span>
+                <button type="button" class="modal-close" id="closeTrustModal" aria-label="Close modal">&times;</button>
+            </div>
+            <h3 id="trustModalTitle">Earn trust by being trustworthy.</h3>
+            <p>
+                Azentia.ai scans and monitors only domains, cloud endpoints, and infrastructure that customers explicitly own and verify.
+                Our AI finds, explains, and prioritises risks—keeping humans firmly in charge of every remediation action.
+            </p>
+            <p>
+                Questions on security, privacy, or data handling? Write directly to
+                <a href="mailto:support@azentia.ai">support@azentia.ai</a>.
+            </p>
+        </div>
+    </div>
 
-    <script>
-        // Generate stars
-        const starsContainer = document.getElementById('stars');
-        for (let i = 0; i < 150; i++) {
-            const star = document.createElement('div');
-            star.className = 'star';
-            star.style.left = Math.random() * 100 + '%';
-            star.style.top = Math.random() * 100 + '%';
-            star.style.animationDelay = Math.random() * 3 + 's';
-            starsContainer.appendChild(star);
-        }
+    <!-- Scroll to Top -->
+    <button type="button" class="scroll-top" id="scrollTop" aria-label="Scroll back to top">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 12.5V3.5M8 3.5L4 7.5M8 3.5L12 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+        </svg>
+    </button>
 
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Header scroll effect
-        const header = document.getElementById('header');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 100) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-
-        // Scroll to top button
-        const scrollTop = document.getElementById('scrollTop');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 500) {
-                scrollTop.classList.add('visible');
-            } else {
-                scrollTop.classList.remove('visible');
-            }
-        });
-
-        scrollTop.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-
-        // Intersection Observer for animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -100px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.product-card, .service-card, .feature-card, .testimonial-card, .process-step').forEach(el => {
-            el.style.opacity = '0';
-            el.style.transform = 'translateY(30px)';
-            el.style.transition = 'all 0.6s ease';
-            observer.observe(el);
-        });
-
-        // Form submission
-        document.querySelector('.submit-btn').addEventListener('click', (e) => {
-            e.preventDefault();
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const subject = document.getElementById('subject').value;
-            const message = document.getElementById('message').value;
-
-            if (name && email && subject && message) {
-                alert('Thank you for your message! We will get back to you soon.');
-                document.getElementById('name').value = '';
-                document.getElementById('email').value = '';
-                document.getElementById('subject').value = '';
-                document.getElementById('message').value = '';
-            } else {
-                alert('Please fill in all fields.');
-            }
-        });
-
-        // Counter animation for stats
-        const animateCounter = (element, target) => {
-            let current = 0;
-            const increment = target / 100;
-            const timer = setInterval(() => {
-                current += increment;
-                if (current >= target) {
-                    element.textContent = target + (element.textContent.includes('%') ? '%' : '+');
-                    clearInterval(timer);
-                } else {
-                    element.textContent = Math.floor(current) + (element.textContent.includes('%') ? '%' : '+');
-                }
-            }, 20);
-        };
-
-        const statsObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
-                    const h3 = entry.target.querySelector('h3');
-                    const text = h3.textContent;
-                    const number = parseInt(text);
-                    h3.textContent = '0' + (text.includes('%') ? '%' : '+');
-                    animateCounter(h3, number);
-                    entry.target.classList.add('animated');
-                }
-            });
-        }, { threshold: 0.5 });
-
-        document.querySelectorAll('.stat-item').forEach(item => {
-            statsObserver.observe(item);
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>
